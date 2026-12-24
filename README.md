@@ -27,10 +27,10 @@ pyTOTP does not store authentication secrets between sessions. No authenticator 
 
 ## Installation
 
-Download or clone the repository:
+Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/pyTOTP.git
+git clone https://github.com/DanForLinux/pyTOTP.git
 cd pyTOTP
 ```
 
@@ -72,8 +72,6 @@ pyTOTP is designed to minimize the persistence of sensitive authentication infor
 **Important:** Users should protect their original TOTP setup key. Anyone possessing that key may be able to generate valid authentication codes.
 
 pyTOTP does not replace the need to retain any recovery codes or backup authentication arrangements provided by the service being protected.
-
-## Licence
 
 ## Development Acknowledgement
 
